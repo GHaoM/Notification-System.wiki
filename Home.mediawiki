@@ -8,7 +8,7 @@
     My system is focused on the noise they made during the working out. If the sound level reaches a very high level. A message is going to send to the manager's or the personal trainer's phone.
     For better managing, the system also covers a dumbbell notification part. If the rack cannot detect the dumbbell for a long time, the system also sends a message to the staff. 
 ### Demo
-
+[Youtube video](https://youtu.be/C_1-euPzrlY)
 ### Material
 -An Android Phone*1
 -A development board*1(Arduino mega in the Video)
